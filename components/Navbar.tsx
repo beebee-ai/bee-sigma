@@ -37,7 +37,7 @@ export default function Navbar({ dict, modalDict, lang }: { dict: any; modalDict
               BEE Sigma
             </span>
             <span className="hidden md:block w-px h-4 bg-white/30 group-data-[solid=true]/navbar:bg-slate-300" />
-            <span className="text-[10px] md:text-xs font-medium tracking-wide mt-0.5 md:mt-0 text-white/80 group-data-[solid=true]/navbar:text-slate-500">
+            <span className="hidden md:block text-xs font-medium tracking-wide md:mt-0 text-white/80 group-data-[solid=true]/navbar:text-slate-500">
               {dict.tagline}
             </span>
           </div>
