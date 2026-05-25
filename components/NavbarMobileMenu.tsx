@@ -24,21 +24,41 @@ export default function MobileMenu({
   const [isModalOpen, setIsModalOpen] = useState(false)
   const pathname = usePathname()
   const currentPathWithoutLang = pathname.replace(`/${lang}`, '') || '/'
+  const nextLang = lang === 'en' ? 'zh' : 'en'
+  const nextLangLabel = lang === 'en' ? '中' : 'EN'
+  const nextLangHref = `/${nextLang}${currentPathWithoutLang === '/' ? '' : currentPathWithoutLang}`
   const mobileMenuLabel = isMobileMenuOpen
     ? (lang === 'zh' ? '关闭导航菜单' : 'Close navigation menu')
     : (lang === 'zh' ? '打开导航菜单' : 'Open navigation menu')
+  const mobileLanguageLabel = lang === 'zh' ? 'Switch language to English' : '切换语言为简体中文'
 
   return (
     <>
-      <button
-        className="relative z-30 lg:hidden p-2 text-white group-data-[solid=true]/navbar:text-slate-900"
-        onClick={() => setIsMobileMenuOpen((open) => !open)}
-        aria-label={mobileMenuLabel}
-        aria-expanded={isMobileMenuOpen}
-        aria-controls="mobile-navigation"
-      >
-        {isMobileMenuOpen ? <X /> : <Menu />}
-      </button>
+      <div className="relative z-30 lg:hidden flex items-center gap-2">
+        <Link
+          href={nextLangHref}
+          prefetch={false}
+          className="inline-flex h-10 min-w-10 items-center justify-center gap-1.5 rounded-full border border-white/15 bg-white/10 px-3 text-xs font-semibold text-white transition-colors hover:bg-white/15 group-data-[solid=true]/navbar:border-slate-200 group-data-[solid=true]/navbar:bg-slate-50 group-data-[solid=true]/navbar:text-slate-800 group-data-[solid=true]/navbar:hover:bg-slate-100"
+          aria-label={mobileLanguageLabel}
+          onClick={() => {
+            setIsMobileLangMenuOpen(false)
+            setIsMobileMenuOpen(false)
+          }}
+        >
+          <Globe className="h-4 w-4" aria-hidden="true" />
+          <span>{nextLangLabel}</span>
+        </Link>
+
+        <button
+          className="p-2 text-white group-data-[solid=true]/navbar:text-slate-900"
+          onClick={() => setIsMobileMenuOpen((open) => !open)}
+          aria-label={mobileMenuLabel}
+          aria-expanded={isMobileMenuOpen}
+          aria-controls="mobile-navigation"
+        >
+          {isMobileMenuOpen ? <X /> : <Menu />}
+        </button>
+      </div>
 
       {isMobileMenuOpen && (
         <>
