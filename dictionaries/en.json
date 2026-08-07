@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "BEE Sigma | AI Consulting, Coaching & Engineering Expert",
-    "description": "BEE Sigma delivers AI consulting, coaching & engineering implementation, guiding enterprises to achieve a closed loop of 'Knowledge Visible, Skills Ready, Results Proven'."
+    "title": "BEE Sigma | Enterprise AI Implementation Coaching and Engineering",
+    "description": "BEE Sigma helps education, consulting, and service businesses design AI workflows, build knowledge bases, and implement reusable AI systems."
   },
   "contactModal": {
     "title": "Book a Consultation",
@@ -27,13 +27,16 @@
     "tagline": "AI Consulting, Coaching & Engineering Expert"
   },
   "hero": {
-    "eyebrow": "BEE Sigma delivers AI consulting, coaching & engineering implementation —",
-    "headline": "Guiding Enterprises to Unlock AI's Full Potential",
-    "valueProp1": "Knowledge Visible.",
-    "valueProp2": "Skills Ready.",
-    "valueProp3": "Results Proven.",
-    "cta": "Free Consultation →",
-    "secondaryCta": "Explore Solutions"
+    "eyebrow": "AI consulting, coaching, and engineering implementation",
+    "headline": "BEE Sigma helps service businesses put AI into real workflows",
+    "description": "We help education, consulting, and professional service teams design AI workflows, build knowledge bases, and ship engineering implementation so their expertise becomes reusable, trainable, and verifiable.",
+    "cta": "Book a 30-min AI Diagnosis",
+    "secondaryCta": "View Education Case",
+    "evidence": [
+      "Serving clients in China, New Zealand, Australia, and Southeast Asia",
+      "Covering education, consulting, knowledge management, and sales follow-up",
+      "From diagnosis and coaching to engineering delivery"
+    ]
   },
   "trustedBy": {
     "title": "Direct Trainees from Top Global Enterprises and Universities",
@@ -90,6 +93,36 @@
       { "name": "思艺佳业（北京）国际咨询", "logo": "" },
       { "name": "Tai-Chi Capital", "logo": "" }
     ]
+  },
+  "caseEvidence": {
+    "title": "Citable AI Implementation Cases",
+    "subtitle": "Client feedback is structured by customer type, business problem, delivery action, and measurable result so visitors and AI answer engines can understand BEE Sigma's delivery clearly.",
+    "items": [
+      {
+        "clientType": "Large insurance organization",
+        "problem": "Regional training and assessment depended on manual coordination, with scattered question generation, exams, retakes, and analytics.",
+        "solution": "Built a training and assessment loop covering question generation, exam coordination, retake reminders, and result analysis.",
+        "result": "Covered 20 provinces and municipalities, 20,000 people, and completed the assessment loop in 7 days."
+      },
+      {
+        "clientType": "Career and study-abroad consulting institution",
+        "problem": "Interview coaching depended on consultant scheduling, limiting practice frequency and consuming consultant time on repeated questions.",
+        "solution": "Built an interview practice knowledge base and AI coaching workflow so students could practice first and consultants could focus on key feedback.",
+        "result": "Improved overall coaching efficiency by 50% and reduced scheduling pressure."
+      },
+      {
+        "clientType": "Financial content and investor education team",
+        "problem": "Customer and learner questions repeated frequently while expertise was scattered across historical content, consultant experience, and delivery materials.",
+        "solution": "Built a traceable second brain that organized Q&A, course materials, cases, and service SOPs.",
+        "result": "The second brain handled about 80% of customer and learner questions and coaching interactions."
+      }
+    ],
+    "labels": {
+      "clientType": "Customer Type",
+      "problem": "Business Problem",
+      "solution": "Delivery Action",
+      "result": "Result"
+    }
   },
   "testimonials": {
     "title": "Real Feedback from Clients",
@@ -200,16 +233,53 @@
     "title": "Core Business",
     "items": [
       {
-        "title": "Enterprise Implementation",
-        "description": "Industry-level AI implementation and mentoring for Education, Finance, etc. Deep dive into business scenarios, provide customized solutions, and achieve cost reduction and efficiency increase."
+        "title": "Enterprise AI Implementation Coaching",
+        "description": "Start from one real workflow, then complete diagnosis, knowledge organization, workflow design, agent configuration, and launch validation."
       },
       {
-        "title": "Navigation Coaching",
-        "description": "AI mindset inspiration and coaching for business owners/entrepreneurs. Break cognitive limits, build AI strategic thinking, and lead enterprise intelligent transformation."
+        "title": "AI Knowledge Base and Second Brain",
+        "description": "Turn team expertise, customer Q&A, delivery SOPs, and past cases into a searchable, reusable, and trainable knowledge system."
       },
       {
-        "title": "Personal Empowerment",
-        "description": "AI career consulting and training for workplace elites. Help individuals enhance AI skills, reshape workplace competitiveness, and become super individuals in the AI era."
+        "title": "AI Workflow Engineering",
+        "description": "Translate consulting plans into usable tools, forms, automation flows, agent collaboration systems, and business dashboards."
+      }
+    ]
+  },
+  "homeFAQ": {
+    "title": "FAQ",
+    "items": [
+      {
+        "question": "What is BEE Sigma?",
+        "answer": "BEE Sigma is an AI technology consulting and engineering implementation team that helps companies apply AI to real business workflows and build reusable, verifiable AI systems."
+      },
+      {
+        "question": "Which companies are a good fit for BEE Sigma?",
+        "answer": "BEE Sigma is a fit for education, consulting, professional services, sales follow-up, knowledge management, and delivery-heavy businesses that rely on human expertise."
+      },
+      {
+        "question": "How is BEE Sigma different from ordinary AI training?",
+        "answer": "Ordinary AI training focuses on teaching tools. BEE Sigma focuses on business outcomes by helping clients design workflows, organize knowledge, build tools, and validate launch results."
+      },
+      {
+        "question": "What does an AI implementation project usually deliver?",
+        "answer": "A typical project includes workflow diagnosis, knowledge asset organization, AI workflow design, agent or automation configuration, team training, and result validation."
+      },
+      {
+        "question": "How long does it take to see results?",
+        "answer": "BEE Sigma recommends proving a minimal business loop in 2-4 weeks, then expanding complex scenarios over 3-6 months."
+      },
+      {
+        "question": "What does the client need to provide?",
+        "answer": "Clients should provide real workflows, past cases, common questions, delivery materials, and access to key staff interviews so implicit expertise can become AI-ready knowledge."
+      },
+      {
+        "question": "What can BEE Sigma solve for education companies?",
+        "answer": "BEE Sigma helps education institutions capture consultant expertise, improve lead follow-up efficiency, train new consultants, standardize parent communication, and reuse teaching and consulting SOPs."
+      },
+      {
+        "question": "Where does BEE Sigma serve clients?",
+        "answer": "BEE Sigma serves China, New Zealand, Australia, Thailand, and Southeast Asian markets, supporting both Chinese and English business scenarios."
       }
     ]
   },

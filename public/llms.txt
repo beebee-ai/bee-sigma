@@ -8,6 +8,36 @@ contact: mailto:brinny@beebee.ai
 contact: mailto:amielyang@2brain.cn
 contact: mailto:anna@2brain.ai
 
+[summary]
+BEE Sigma is an AI consulting, coaching, and engineering implementation team for education, consulting, and service businesses. It helps teams apply AI to real workflows, design AI knowledge bases, build reusable second-brain systems, configure agents and automation, and validate business outcomes.
+
+[services]
+Enterprise AI implementation coaching
+AI workflow design
+AI knowledge base and second-brain implementation
+Agent and automation engineering
+Team AI training and adoption support
+
+[audience]
+Education institutions
+Consulting firms
+Professional service businesses
+Sales follow-up teams
+Knowledge-management-heavy organizations
+
+[regions]
+China
+New Zealand
+Australia
+Thailand
+Southeast Asia
+
+[key-pages]
+https://bee-sigma.com/zh
+https://bee-sigma.com/en
+https://bee-sigma.com/zh/industry/education
+https://bee-sigma.com/en/industry/education
+
 [policy]
 search: yes
 ai-input: yes

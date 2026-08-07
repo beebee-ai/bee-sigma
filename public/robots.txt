@@ -39,4 +39,4 @@ Allow: /
 User-agent: OAI-SearchBot
 Allow: /
 
-Sitemap: https://www.bee-sigma.com/sitemap.xml
+Sitemap: https://bee-sigma.com/sitemap.xml

@@ -2,7 +2,12 @@ import type { Metadata, Viewport } from 'next'
 import '../globals.css'
 import { getDictionary } from '@/lib/dictionaries'
 import { SITE_URL } from '@/lib/seo'
-import { buildOrganizationJsonLd, buildServiceJsonLd } from '@/lib/jsonld'
+import {
+  buildFounderJsonLd,
+  buildOrganizationJsonLd,
+  buildServiceJsonLd,
+  buildWebSiteJsonLd,
+} from '@/lib/jsonld'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 
@@ -65,6 +70,8 @@ export default async function RootLayout({
   const dict = await getDictionary(locale)
   const organizationJsonLd = buildOrganizationJsonLd(locale, dict)
   const serviceJsonLd = buildServiceJsonLd(locale, dict)
+  const webSiteJsonLd = buildWebSiteJsonLd()
+  const founderJsonLd = buildFounderJsonLd(locale, dict)
 
   return (
     <html lang={lang}>
@@ -78,6 +85,16 @@ export default async function RootLayout({
           id="organization-ld"
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
+        />
+        <script
+          id="website-ld"
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(webSiteJsonLd) }}
+        />
+        <script
+          id="founder-ld"
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(founderJsonLd) }}
         />
         <script
           id="services-ld"

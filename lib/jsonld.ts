@@ -5,9 +5,22 @@ interface ServiceItem {
   description: string
 }
 
+interface FAQItem {
+  question: string
+  answer: string
+}
+
 interface Dictionary {
   metadata: { title: string; description: string }
   services: { items: ServiceItem[] }
+  homeFAQ: { items: FAQItem[] }
+  about: {
+    founder: {
+      name: string
+      bio: string[]
+    }
+  }
+  nav: { home: string }
 }
 
 const CONTACT_POINTS = [
@@ -83,7 +96,12 @@ export function buildServiceJsonLd(locale: Locale, dict: Dictionary) {
     '@id': `${SITE_URL}/#service-${index}`,
     name: item.title,
     description: item.description,
-    serviceType: 'AI Consulting',
+    serviceType: [
+      'AI implementation consulting',
+      'AI workflow design',
+      'Knowledge base implementation',
+      'Agent and automation engineering',
+    ],
     provider: {
       '@type': 'Organization',
       '@id': `${SITE_URL}/#organization`,
@@ -95,4 +113,64 @@ export function buildServiceJsonLd(locale: Locale, dict: Dictionary) {
       { '@type': 'Country', name: 'Thailand' },
     ],
   }))
+}
+
+export function buildWebSiteJsonLd() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    '@id': `${SITE_URL}/#website`,
+    url: SITE_URL,
+    name: 'BEE Sigma',
+    inLanguage: ['zh-CN', 'en'],
+    publisher: {
+      '@id': `${SITE_URL}/#organization`,
+    },
+  }
+}
+
+export function buildFounderJsonLd(locale: Locale, dict: Dictionary) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Person',
+    '@id': `${SITE_URL}/#pin-zhou`,
+    name: dict.about.founder.name,
+    jobTitle: locale === 'zh' ? 'BEEBEE AI / 2Brain 创始人' : 'Founder of BEEBEE AI / 2Brain',
+    worksFor: {
+      '@id': `${SITE_URL}/#organization`,
+    },
+    description: dict.about.founder.bio.join(' '),
+  }
+}
+
+export function buildFAQPageJsonLd(locale: Locale, dict: Dictionary) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    '@id': `${SITE_URL}/${locale}#faq`,
+    mainEntity: dict.homeFAQ.items.map((item) => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: item.answer,
+      },
+    })),
+  }
+}
+
+export function buildBreadcrumbJsonLd(locale: Locale, dict: Dictionary) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    '@id': `${SITE_URL}/${locale}#breadcrumb`,
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: dict.nav.home,
+        item: `${SITE_URL}/${locale}`,
+      },
+    ],
+  }
 }
