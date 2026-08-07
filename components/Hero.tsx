@@ -11,6 +11,14 @@ export default function Hero({ dict, modalDict, lang }: { dict: any; modalDict: 
   const headlineLines = Array.isArray(dict.headlineLines) && dict.headlineLines.length > 0
     ? dict.headlineLines
     : [dict.headline]
+  const description = dict.description ?? ''
+  const noWrapTail = typeof dict.descriptionNoWrapTail === 'string'
+    ? dict.descriptionNoWrapTail
+    : ''
+  const hasNoWrapTail = noWrapTail.length > 0 && description.endsWith(noWrapTail)
+  const descriptionLead = hasNoWrapTail
+    ? description.slice(0, -noWrapTail.length)
+    : description
 
   return (
     <section
@@ -41,8 +49,11 @@ export default function Hero({ dict, modalDict, lang }: { dict: any; modalDict: 
             ))}
           </h1>
 
-          <p className="mx-auto mb-8 max-w-3xl text-base md:text-xl leading-relaxed text-slate-200">
-            {dict.description}
+          <p className="mx-auto mb-8 max-w-3xl text-base md:text-xl leading-relaxed text-slate-200 text-pretty">
+            {descriptionLead}
+            {hasNoWrapTail ? (
+              <span className="whitespace-nowrap">{noWrapTail}</span>
+            ) : null}
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
