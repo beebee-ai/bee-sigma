@@ -159,18 +159,25 @@ export function buildFAQPageJsonLd(locale: Locale, dict: Dictionary) {
   }
 }
 
-export function buildBreadcrumbJsonLd(locale: Locale, dict: Dictionary) {
+export function buildBreadcrumbJsonLd(
+  locale: Locale,
+  dict: Dictionary,
+  trail: { name: string; path: string }[] = [],
+) {
+  const items = [
+    { name: dict.nav.home, item: `${SITE_URL}/${locale}` },
+    ...trail.map((t) => ({ name: t.name, item: `${SITE_URL}/${locale}${t.path}` })),
+  ]
+
   return {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
-    '@id': `${SITE_URL}/${locale}#breadcrumb`,
-    itemListElement: [
-      {
-        '@type': 'ListItem',
-        position: 1,
-        name: dict.nav.home,
-        item: `${SITE_URL}/${locale}`,
-      },
-    ],
+    '@id': `${SITE_URL}/${locale}${trail.length ? trail[trail.length - 1].path : ''}#breadcrumb`,
+    itemListElement: items.map((it, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: it.name,
+      item: it.item,
+    })),
   }
 }

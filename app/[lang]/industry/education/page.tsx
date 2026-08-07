@@ -1,6 +1,7 @@
 import { getDictionary } from '@/lib/dictionaries'
 import type { Metadata } from 'next'
 import { buildAlternates, type Locale } from '@/lib/seo'
+import { buildBreadcrumbJsonLd } from '@/lib/jsonld'
 import PainPoints from '@/components/PainPoints'
 import Process from '@/components/Process'
 import EduResults from '@/components/EduResults'
@@ -43,9 +44,18 @@ export default async function EducationIndustryPage({
 }) {
   const { lang } = await params
   const dict = await getDictionary(lang as 'en' | 'zh')
+  const breadcrumbJsonLd = buildBreadcrumbJsonLd(lang as Locale, dict, [
+    { name: dict.nav.education, path: '/industry/education' },
+  ])
 
   return (
     <main className="pt-16 md:pt-20">
+      <script
+        id="edu-breadcrumb-ld"
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
+
       <section className="py-16 md:py-24 bg-slate-950 text-white text-center relative overflow-hidden">
         <div className="absolute inset-0 z-0 opacity-20">
           <div className="absolute top-0 right-0 w-1/2 h-full bg-gold-600/20 blur-[100px]" />

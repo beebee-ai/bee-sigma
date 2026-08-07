@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from 'next'
 import '../globals.css'
 import { getDictionary } from '@/lib/dictionaries'
-import { SITE_URL } from '@/lib/seo'
+import { SITE_URL, getLocalizedUrl, type Locale } from '@/lib/seo'
 import {
   buildFounderJsonLd,
   buildOrganizationJsonLd,
@@ -41,6 +41,9 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
       description: dict.metadata.description,
       images: ['/og-image.png'],
       type: 'website',
+      url: getLocalizedUrl(lang as Locale, '/'),
+      siteName: 'BEE Sigma',
+      locale: lang === 'zh' ? 'zh_CN' : 'en_US',
     },
     twitter: {
       card: 'summary_large_image',

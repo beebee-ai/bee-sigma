@@ -1,4 +1,4 @@
-# robots.txt for bee-sigma.com
+# robots.txt for www.bee-sigma.com
 
 User-agent: *
 Allow: /
@@ -39,4 +39,4 @@ Allow: /
 User-agent: OAI-SearchBot
 Allow: /
 
-Sitemap: https://bee-sigma.com/sitemap.xml
+Sitemap: https://www.bee-sigma.com/sitemap.xml

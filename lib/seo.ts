@@ -3,7 +3,7 @@ import type { Metadata } from 'next'
 export const LOCALES = ['en', 'zh'] as const
 export type Locale = (typeof LOCALES)[number]
 
-const DEFAULT_SITE_URL = 'https://bee-sigma.com'
+const DEFAULT_SITE_URL = 'https://www.bee-sigma.com'
 
 export const SITE_URL =
   process.env.APP_URL && /^https?:\/\//.test(process.env.APP_URL)
