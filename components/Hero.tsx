@@ -8,6 +8,9 @@ const ContactModal = dynamic(() => import('./ContactModal'), { ssr: false })
 
 export default function Hero({ dict, modalDict, lang }: { dict: any; modalDict: any; lang: string }) {
   const [isModalOpen, setIsModalOpen] = useState(false)
+  const headlineLines = Array.isArray(dict.headlineLines) && dict.headlineLines.length > 0
+    ? dict.headlineLines
+    : [dict.headline]
 
   return (
     <section
@@ -31,7 +34,11 @@ export default function Hero({ dict, modalDict, lang }: { dict: any; modalDict: 
           </p>
 
           <h1 className="text-3xl sm:text-4xl md:text-5xl xl:text-6xl font-[800] mb-6 leading-[1.15] text-white text-center">
-            {dict.headline}
+            {headlineLines.map((line: string, index: number) => (
+              <span key={index} className="block text-balance">
+                {line}
+              </span>
+            ))}
           </h1>
 
           <p className="mx-auto mb-8 max-w-3xl text-base md:text-xl leading-relaxed text-slate-200">

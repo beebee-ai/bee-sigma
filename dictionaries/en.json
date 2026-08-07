@@ -29,6 +29,10 @@
   "hero": {
     "eyebrow": "AI consulting, coaching, and engineering implementation",
     "headline": "BEE Sigma helps service businesses put AI into real workflows",
+    "headlineLines": [
+      "BEE Sigma helps service businesses",
+      "put AI into real workflows"
+    ],
     "description": "We help education, consulting, and professional service teams design AI workflows, build knowledge bases, and ship engineering implementation so their expertise becomes reusable, trainable, and verifiable.",
     "cta": "Book a 30-min AI Diagnosis",
     "secondaryCta": "View Education Case",
