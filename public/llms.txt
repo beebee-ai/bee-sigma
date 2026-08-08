@@ -2,7 +2,7 @@
 
 version: 1.0
 
-site: https://www.bee-sigma.com/
+site: https://bee-sigma.com/
 owner: BeeBee AI
 contact: mailto:brinny@beebee.ai
 contact: mailto:amielyang@2brain.cn
@@ -33,10 +33,10 @@ Thailand
 Southeast Asia
 
 [key-pages]
-https://www.bee-sigma.com/zh
-https://www.bee-sigma.com/en
-https://www.bee-sigma.com/zh/industry/education
-https://www.bee-sigma.com/en/industry/education
+https://bee-sigma.com/zh
+https://bee-sigma.com/en
+https://bee-sigma.com/zh/industry/education
+https://bee-sigma.com/en/industry/education
 
 [policy]
 search: yes
